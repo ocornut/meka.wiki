@@ -18,7 +18,7 @@ sudo apt-get install libpng-dev libcurl4-gnutls-dev libfreetype6-dev libjpeg-dev
 sudo apt-get install libvorbis-dev libopenal-dev libphysfs-dev 
 sudo apt-get install libgtk2.0-dev libasound-dev libpulse-dev libflac-dev libdumb1-dev
 sudo apt-get install exuberant-ctags dvi2ps dvipdfmx latex2html pandoc
-sudo git clone git://alleg.git.sourceforge.net/gitroot/alleg/allegro
+sudo git clone https://github.com/liballeg/allegro5.git
 cd allegro
 sudo git checkout 5.0
 sudo mkdir build
@@ -32,10 +32,7 @@ sudo ldconfig
 Now we need to get the latest meka source code:
 
 ```
-mkdir meka
-cd meka
-sudo apt-get install subversion
-svn co svn://svn.smspower.org/meka/trunk/meka
+sudo git clone https://github.com/ocornut/meka.git
 ```
 
 This will make a meka directory in your folder

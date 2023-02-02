@@ -1,4 +1,31 @@
 A quick guide to compiling meka for ubuntu linux
+
+22.04 Jammy
+--
+```Dockerfile
+# Dockerfile
+FROM docker.io/ubuntu:22.04
+
+RUN apt update && apt install -y \
+    cmake \
+    build-essential \
+    liballegro-audio5-dev \
+    liballegro-image5-dev \
+    liballegro-ttf5-dev \
+    liballegro5-dev \
+    git
+
+WORKDIR /root
+RUN git clone https://github.com/ocornut/meka.git
+WORKDIR /root/meka/meka/srcs
+RUN make
+
+WORKDIR /root/meka/meka/
+CMD ./meka
+
+```
+
+
 Ubuntu version used: 12.04.1
 --
 

@@ -21,7 +21,7 @@ WORKDIR /root/meka/meka/srcs
 RUN make
 
 WORKDIR /root/meka/meka/
-CMD ./meka
+CMD ../meka
 
 ```
 

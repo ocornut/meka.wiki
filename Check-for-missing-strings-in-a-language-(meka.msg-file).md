@@ -3,7 +3,7 @@ Don't send the file to an LLM, use a script to extract the missing fields.
 This is in powershell:
 
 .\Compare-MekaLangs.ps1 -Path meka.msg
-# or compare another pair:
+Compare a pair:
 .\Compare-MekaLangs.ps1 -Path meka.msg -Base English -Other Deutsch
 
 The script:
